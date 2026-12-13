@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TVSaver</title>
+    <link rel="stylesheet" href="./popup.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-left">
+        <span class="brand">TVSaver</span>
+        <span id="media-count" class="count-pill">0</span>
+      </div>
+      <button id="rescan-btn" class="btn btn-ghost" type="button" title="ページを再スキャン">
+        再スキャン
+      </button>
+    </header>
+
+    <main class="main">
+      <div id="popup-alert" class="alert-banner hidden" role="alert"></div>
+
+      <section class="section">
+        <div class="section-header">
+          <h2>検出した動画</h2>
+          <button id="clear-media-btn" class="btn btn-text hidden" type="button">
+            一覧をクリア
+          </button>
+        </div>
+        <div id="media-list" class="list"></div>
+      </section>
+
+      <section id="tasks-section" class="section hidden">
+        <div class="section-header">
+          <h2>ダウンロード</h2>
+          <button id="clear-tasks-btn" class="btn btn-text" type="button">
+            完了済みをクリア
+          </button>
+        </div>
+        <div id="tasks-list" class="list"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      利用規約・著作権法を遵守し、個人利用の範囲でご使用ください。
+    </footer>
+
+    <script type="module" src="./index.ts"></script>
+  </body>
+</html>

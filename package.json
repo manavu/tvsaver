@@ -1,0 +1,22 @@
+{
+  "name": "tvsaver",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Chrome Extension (MV3) for detecting and saving MP4 / HLS videos locally",
+  "scripts": {
+    "build": "vite build && vite build --config vite.content.config.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "mux.js": "^7.0.3"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.314",
+    "typescript": "^5.8.3",
+    "vite": "^6.2.0",
+    "vitest": "^3.1.0"
+  }
+}
